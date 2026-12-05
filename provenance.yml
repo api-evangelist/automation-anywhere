@@ -8,6 +8,9 @@ artifacts:
   a2a/automation-anywhere-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/automation-anywhere-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/automation-anywhere-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -18,6 +21,9 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   authentication/automation-anywhere-authentication.yml:
+    method: derived
+    evidence: declared in the artifact
+  billing-api/automation-anywhere-billing-api.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/automation-anywhere-capability-edges.yml:
@@ -243,6 +249,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -542,7 +551,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -614,6 +623,12 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/automation-anywhere-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -623,6 +638,9 @@ artifacts:
   llms/automation-anywhere-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/automation-anywhere-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/automation-anywhere-mcp.yml:
     method: searched
     evidence: declared in the artifact
